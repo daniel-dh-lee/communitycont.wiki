@@ -25,10 +25,11 @@ ggplot(data = crime, aes(x=HOUR, fill = OFFENSE_CODE_GROUP)) +
   geom_histogram(bins = 24, position="stack") +
   scale_fill_discrete(guide=FALSE)
 ```
-
-![Stacked bar chart](/Users/donghyunlee/Desktop/bar.png)
-
 ![aabb](https://cloud.netlifyusercontent.com/assets/344dbf88-fdf9-42bb-adb4-46f01eedd629/d135f39a-7d15-458c-a58d-cc35e304f9d4/9-stacked-bar-chart-final-large-opt.png)
+
+### Drawing a map using leaflet
+
+### Drawing a timeseries 
 
 # Using Tableau
 
