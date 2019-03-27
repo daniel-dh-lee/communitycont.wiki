@@ -12,8 +12,18 @@ INCIDENT_NUMBER, OFFENSE_CODE, OFFENSE_CODE_GROUP, OFFENSE_DESCRIPTION, DISTRICT
 
 # Using R
 First, we will try plotting different graphs using R.
+
+
 ```{r}
 crime <- read.csv("~/Downloads/crime.csv")
+```
+
+##Drawing a stacked bar chart 
+```{r}
+library(ggplot2)
+ggplot(data = crime, aes(x=HOUR, fill = OFFENSE_CODE_GROUP)) +
+  geom_histogram(bins = 24, position="stack") +
+  scale_fill_discrete(guide=FALSE)
 ```
 # Using Tableau
 
