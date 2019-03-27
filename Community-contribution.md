@@ -25,6 +25,9 @@ ggplot(data = crime, aes(x=HOUR, fill = OFFENSE_CODE_GROUP)) +
   geom_histogram(bins = 24, position="stack") +
   scale_fill_discrete(guide=FALSE)
 ```
+
+![Stacked bar chart](file:///Users/donghyunlee/Desktop/bar.png)
+
 # Using Tableau
 
 Introduction
