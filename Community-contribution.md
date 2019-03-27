@@ -18,7 +18,7 @@ First, we will try plotting different graphs using R.
 crime <- read.csv("~/Downloads/crime.csv")
 ```
 
-## Drawing a stacked bar chart 
+### Drawing a stacked bar chart 
 ```{r}
 library(ggplot2)
 ggplot(data = crime, aes(x=HOUR, fill = OFFENSE_CODE_GROUP)) +
